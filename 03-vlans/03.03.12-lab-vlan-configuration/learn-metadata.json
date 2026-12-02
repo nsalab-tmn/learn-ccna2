@@ -2,6 +2,7 @@
     "title": "Работа в симуляторе: конфигурация сетей VLAN",
     "shortName": "lab-3.3.12",
     "materialType": "lab",
+    "answersIn": "environment",
     "description": "Цель лабораторной работы: отработка навыков, необходимых для настройки сетей на базе VLAN.",
     "difficulty": 1,
     "duration": "PT0H17M",
