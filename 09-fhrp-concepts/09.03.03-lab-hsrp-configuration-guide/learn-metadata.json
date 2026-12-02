@@ -2,6 +2,7 @@
     "title": "Работа в симуляторе: конфигурация HSRP",
     "shortName": "lab-9.3.3",
     "materialType": "lab",
+    "answersIn": "environment",
     "description": "Цель лабораторной работы: отрабока навыков, необходимых для настройки протокола HSRP",
     "difficulty": 1,
     "duration": "PT0H29M",

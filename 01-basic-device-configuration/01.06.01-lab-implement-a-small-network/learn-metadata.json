@@ -2,6 +2,7 @@
     "title": "Работа в симуляторе: реализация небольшой сети",
     "shortName": "lab-1.6.1",
     "materialType": "lab",
+    "answersIn": "environment",
     "description": "Цель лабораторной работы: отработка комплексных навыков базовой настройке сетевых устройств.",
     "difficulty": 1,
     "duration": "PT0H5M",

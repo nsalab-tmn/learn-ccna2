@@ -2,6 +2,7 @@
     "title": "Работа в симуляторе: реализация конфигурации DHCPv4",
     "shortName": "lab-7.4.1",
     "materialType": "lab",
+    "answersIn": "environment",
     "description": "Цель лабораторной работы: отработка комплексных навыков по настройке протокола DHCPv4.",
     "difficulty": 1,
     "duration": "PT0H13M",
